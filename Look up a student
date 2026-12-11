@@ -1,0 +1,13 @@
+marks = {
+    "kiran": 82,
+    "Ravi": 67,
+    "mani": 91,
+    "vijayy": 74
+}
+
+name = input("Enter name: ")
+
+if name in marks:
+    print(marks[name])
+else:
+    print("Not found")

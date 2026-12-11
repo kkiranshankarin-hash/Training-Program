@@ -1,0 +1,12 @@
+student = {
+    "name": "kiran",
+    "dept": "IT",
+    "marks": 82
+}
+
+print(student["marks"])
+
+student["year"] = 3
+student["marks"] = 90
+
+print(student)
