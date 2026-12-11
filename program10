@@ -1,0 +1,14 @@
+def first_and_last(s):
+
+    if len(s) == 1:
+        return s + s
+
+    else:
+        return s[0] + s[-1]
+
+
+string = input("Enter a string: ")
+
+result = first_and_last(string)
+
+print("Result:", result)
