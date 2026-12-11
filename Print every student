@@ -1,8 +1,8 @@
 marks = {
-    "Asha": 82,
-    "Ravi": 67,
-    "Meena": 91,
-    "Karan": 74
+    "karthik": 82,
+    "bharath": 67,
+    "naveen": 91,
+    "jana": 74
 }
 
 for name in marks:
